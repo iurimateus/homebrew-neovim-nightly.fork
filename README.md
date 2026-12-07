@@ -8,6 +8,6 @@ Use it at your own risks.
 ## Usage
 
 1. Unlink or uninstall existing neovim `brew unlink neovim`/`brew uninstall neovim`
-2. Tap this repository `brew tap cognominal/neovim-nightly.fork`
-3. Install neovim nightly `brew install --cask cognominal/neovim-nightly.fork/neovim-nightly`
+2. Tap this repository `brew tap iurimateus/neovim-nightly.fork`
+3. Install neovim nightly `brew install --cask iurimateus/neovim-nightly.fork/neovim-nightly`
 4. Run neovim using `nvim` in the command line
